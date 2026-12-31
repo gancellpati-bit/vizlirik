@@ -1,12 +1,12 @@
 {
   "app": "vizlirik",
-  "version": "1.0.2",
-  "notes": "Baru: Tempel & Sesuaikan Otomatis — tempel lirik asli, aplikasi menempatkannya mengikuti suara vokal. Perbaikan: bilah progres tidak lagi tampil saat tidak berjalan, dan tombol Putar langsung jalan sehabis buat lirik (tidak perlu tutup-buka aplikasi).",
-  "publishedAt": "2026-12-31T11:54:38.531Z",
+  "version": "1.0.3",
+  "notes": "Baru: 10 gaya lirik benar-benar berbeda dengan font asli tertanam dan efek kata aktif lebih berani. Awal baris lirik dirapikan otomatis mengikuti suara vokal. Installer pembaruan lama dibersihkan otomatis supaya tidak menumpuk.",
+  "publishedAt": "2026-12-31T16:22:03.682Z",
   "installer": {
-    "url": "https://github.com/gancellpati-bit/vizlirik/releases/download/v1.0.2/VizLirik-Setup-1.0.2.exe",
-    "sha256": "842b62253528e31af77ffca3e4cdd49a8d118fd1db469498a205eda224306397",
-    "size": 107735517
+    "url": "https://github.com/gancellpati-bit/vizlirik/releases/download/v1.0.3/VizLirik-Setup-1.0.3.exe",
+    "sha256": "ab88abd45a733301dc09f75d0f45b7bffbd132bd52929b3f129d0070915dd227",
+    "size": 108816899
   },
-  "signature": "QNM4TtQXffgf8hpdCQrqzYprIE/g5i+0sm89KTcaxVT+8Z2rKzqRn3tQDNXRp1ctWTOWydAzkWtsbM49jD/oDA=="
+  "signature": "+qiuz6Nas3rP/4ttQGLvdvF3mFRh8LsRi5kXVyD7WTCrgq+GzT5NmmPAGFinS22jz8/OlboWW1vyPIQahSBJAQ=="
 }
