@@ -1,0 +1,12 @@
+{
+  "app": "vizlirik",
+  "version": "1.0.1",
+  "notes": "Pembaruan satu ketuk: tombol Pembaruan di atas, cek otomatis saat aplikasi dibuka, proyek dan model tetap aman.",
+  "publishedAt": "2026-12-31T11:07:30.355Z",
+  "installer": {
+    "url": "https://github.com/gancellpati-bit/vizlirik/releases/download/v1.0.1/VizLirik-Setup-1.0.1.exe",
+    "sha256": "206f2fd140a8cd99bb0ab59700e3c91721997674a5ba292c78007756357b4efb",
+    "size": 107729877
+  },
+  "signature": "JI7z04aQhc0cvSL8pQaQETRRFjKeqL3r/Pk5I1VBm+IqnHRzQJd8vJnZ0NW/BUyCeLmcVcz5OfzeWM0ktCjICA=="
+}
