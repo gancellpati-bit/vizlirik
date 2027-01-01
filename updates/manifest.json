@@ -1,12 +1,12 @@
 {
   "app": "vizlirik",
-  "version": "1.0.14",
-  "notes": "Audit menyeluruh: upload terikat proyek 16:9, ganti audio bersih, tempo/nada diperbaiki, tempelan lirik tersimpan, resolusi 9:16 sesuai label, keamanan unduhan alat, preview hemat CPU.",
-  "publishedAt": "2027-01-01T12:35:26.514Z",
+  "version": "1.0.15",
+  "notes": "Semua ide audit: koreksi tempo/fase, ringkasan ekspor, pilih thumbnail A/B, antrean persisten, satu definisi reff, prompt genre lengkap, indikator kelengkapan, kamus hati-hati, cadangan berkala, decode hemat memori, hapus semua lirik.",
+  "publishedAt": "2027-01-01T12:47:42.726Z",
   "installer": {
-    "url": "https://github.com/gancellpati-bit/vizlirik/releases/download/v1.0.14/VizLirik-Setup-1.0.14.exe",
-    "sha256": "b76ed63a5ecde9576d8e7a38938afd603548470e1ca597b7e82d57d2ff6cf20a",
-    "size": 109294616
+    "url": "https://github.com/gancellpati-bit/vizlirik/releases/download/v1.0.15/VizLirik-Setup-1.0.15.exe",
+    "sha256": "ada63155b8d16e48c22441dbe9f529da9edefbebdb03f0a6df10c81254be0e4e",
+    "size": 109302471
   },
-  "signature": "NL/vvFhtQUxNPRcdHbf3zI7f7ZKnwu0T1euD+3ITdimILDXLBOrydA3dWNBiebGsdb6ejasu0iuEzsf91ytsAw=="
+  "signature": "DFWUG1hpQ0vNg746VUSIM+HSgI3rloLMkpuqeXO0qesSY/IKGp3mBtJs1eif5jTKfc/5Tsviw3JlFVCmKmwBBg=="
 }
