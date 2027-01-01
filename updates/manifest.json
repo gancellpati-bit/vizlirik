@@ -1,12 +1,12 @@
 {
   "app": "vizlirik",
-  "version": "1.0.3",
-  "notes": "Baru: 10 gaya lirik benar-benar berbeda dengan font asli tertanam dan efek kata aktif lebih berani. Awal baris lirik dirapikan otomatis mengikuti suara vokal. Installer pembaruan lama dibersihkan otomatis supaya tidak menumpuk.",
-  "publishedAt": "2026-12-31T16:22:03.682Z",
+  "version": "1.0.4",
+  "notes": "Mode Cepat: seret lagu langsung jadi, template genre R&B/Reggae/Rock sekali klik, antrean banyak lagu, Shorts otomatis cari reff, paket upload thumbnail+judul/deskripsi/hashtag, klik dua kali judul untuk edit, latar logo putih bisa dihilangkan. Plus audit menyeluruh: banyak perbaikan bug dan kinerja untuk RAM 4 GB.",
+  "publishedAt": "2026-12-31T16:46:35.960Z",
   "installer": {
-    "url": "https://github.com/gancellpati-bit/vizlirik/releases/download/v1.0.3/VizLirik-Setup-1.0.3.exe",
-    "sha256": "ab88abd45a733301dc09f75d0f45b7bffbd132bd52929b3f129d0070915dd227",
-    "size": 108816899
+    "url": "https://github.com/gancellpati-bit/vizlirik/releases/download/v1.0.4/VizLirik-Setup-1.0.4.exe",
+    "sha256": "18161ec9e19e17c684ba0e12c38dc97b7199b1a3ca7f753a5d94e492ef1585d6",
+    "size": 108825387
   },
-  "signature": "+qiuz6Nas3rP/4ttQGLvdvF3mFRh8LsRi5kXVyD7WTCrgq+GzT5NmmPAGFinS22jz8/OlboWW1vyPIQahSBJAQ=="
+  "signature": "OfqjNo6S73NHfOuBKOJdlAGZhoXHI3Jx3O/gMzqaRP3wlOr+vdgvVWFj8JqgnyU1LCXKs4czlQXqReIKCSI0Cg=="
 }
