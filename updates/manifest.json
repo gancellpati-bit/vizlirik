@@ -1,12 +1,12 @@
 {
   "app": "vizlirik",
-  "version": "1.0.7",
-  "notes": "Baru: meja kerja per channel — klik profil channel beralih ke proyek terakhir channel itu atau proyek kosong baru, proyek channel lain tidak tertimpa; tombol Pasang template ke proyek ini untuk perilaku lama; daftar proyek terfilter per channel dengan lencana channel; ingat proyek dan tahap terakhir tiap channel; folder hasil ekspor per channel di Videos/VizLirik/<nama channel>.",
-  "publishedAt": "2027-01-01T06:14:27.434Z",
+  "version": "1.0.8",
+  "notes": "Baru: tempel gambar dari Gemini (Ctrl+V) jadi latar/logo tanpa unduh, tempel lirik dari ChatGPT dikenali otomatis, seret gambar dari tab Chrome jadi latar, bundle proyek utuh satu file (.vizlirik), dan bersihkan bahan hasil ekspor setelah upload. Klik Pembaruan untuk memasang.",
+  "publishedAt": "2027-01-01T06:26:49.133Z",
   "installer": {
-    "url": "https://github.com/gancellpati-bit/vizlirik/releases/download/v1.0.7/VizLirik-Setup-1.0.7.exe",
-    "sha256": "70e604c8d85631cc97009d185eaa1b8c7717ca8c3563ac25d11c7c9f7d3cd2fb",
-    "size": 108850001
+    "url": "https://github.com/gancellpati-bit/vizlirik/releases/download/v1.0.8/VizLirik-Setup-1.0.8.exe",
+    "sha256": "f2a380f7155be2b70fb6808dd1be7fb60c430c5f8520736d80f17699adc1af27",
+    "size": 108859922
   },
-  "signature": "yfNu8+bsMUt55I3D4IPwbZV4e2PDYXlh5cJj+dUGk3Ct+DepslWkb5SIVT3nXULjWuix6oa+2jQjBvtm0JGnBA=="
+  "signature": "2FHGy6TVMXozOOFhx71jNpeSq01guhSInIH4mXwxNgMaq16msZ9L6nQGc88tNNkl0VbIPADIZLx53SjNDQ1lAg=="
 }
