@@ -1,12 +1,12 @@
 {
   "app": "vizlirik",
-  "version": "1.0.11",
-  "notes": "Kejelasan proses lirik: status menyebut nama proses (Tempel & Sesuaikan / Lirik Otomatis), bar loading menempel di bawah tombol yang bekerja dan tombolnya berdenyut; pola sama untuk Pisah Vokal dan Ekspor.",
-  "publishedAt": "2027-01-01T09:28:23.913Z",
+  "version": "1.0.12",
+  "notes": "Perbaikan Pisah Vokal di Windows: pengekstrak terbundel, tidak bergantung tar/bzip2 sistem. Pesan error ramah.",
+  "publishedAt": "2027-01-01T11:49:28.297Z",
   "installer": {
-    "url": "https://github.com/gancellpati-bit/vizlirik/releases/download/v1.0.11/VizLirik-Setup-1.0.11.exe",
-    "sha256": "6fddbabed8e2465b06b0cf78b7c5c7a307699af13e4ff85cc521214b602c165b",
-    "size": 108855506
+    "url": "https://github.com/gancellpati-bit/vizlirik/releases/download/v1.0.12/VizLirik-Setup-1.0.12.exe",
+    "sha256": "23d4f37afe1e0a226b7a4a2a5e69d3372168a82e7f74f281ab89a747232c87be",
+    "size": 109290154
   },
-  "signature": "DNfBPXJHVdVQC4WUwl1BvkX6GqsmzPu+RqiZek5Aawr2rbMTzK9DJNzdAlHOk9GbBA9LoS/FX0KfOwqYx1zYBw=="
+  "signature": "NRQd+UbT34iFge62tU5gggs9qMAp9tWXes8ngUfFAiVqCO1abb5TGlR5ukwNKfoT8J7482XguKyXb0TCBQQ2CQ=="
 }
