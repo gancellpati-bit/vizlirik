@@ -1,12 +1,12 @@
 {
   "app": "vizlirik",
-  "version": "1.0.8",
-  "notes": "Baru: tempel gambar dari Gemini (Ctrl+V) jadi latar/logo tanpa unduh, tempel lirik dari ChatGPT dikenali otomatis, seret gambar dari tab Chrome jadi latar, bundle proyek utuh satu file (.vizlirik), dan bersihkan bahan hasil ekspor setelah upload. Klik Pembaruan untuk memasang.",
-  "publishedAt": "2027-01-01T06:26:49.133Z",
+  "version": "1.0.9",
+  "notes": "Pembantu prompt Gemini/ChatGPT/Suno, kamus koreksi lirik, penilai thumbnail, Mode Cepat manual/tanya dulu, menu klik kanan, banner pembaruan yang jelas.",
+  "publishedAt": "2027-01-01T07:27:53.479Z",
   "installer": {
-    "url": "https://github.com/gancellpati-bit/vizlirik/releases/download/v1.0.8/VizLirik-Setup-1.0.8.exe",
-    "sha256": "f2a380f7155be2b70fb6808dd1be7fb60c430c5f8520736d80f17699adc1af27",
-    "size": 108859922
+    "url": "https://github.com/gancellpati-bit/vizlirik/releases/download/v1.0.9/VizLirik-Setup-1.0.9.exe",
+    "sha256": "2f88700e23530a8c4f90a7fd70cb6c8bae394fced875f5155d559605fd197407",
+    "size": 108867759
   },
-  "signature": "2FHGy6TVMXozOOFhx71jNpeSq01guhSInIH4mXwxNgMaq16msZ9L6nQGc88tNNkl0VbIPADIZLx53SjNDQ1lAg=="
+  "signature": "lA76MBdGNN+Fgyp82jnTKG+hR2goH6yINF8mj3ZcFLLR7rNZmBPNxbnfsjkX2U0yqAUD+/JfrmANHrWZGyMaAQ=="
 }
