@@ -1,12 +1,12 @@
 {
   "app": "vizlirik",
-  "version": "1.0.13",
-  "notes": "Pengaman beban berat: peringatan RAM kecil sebelum Pisah Vokal/mode Akurat, thread dibatasi, prioritas diturunkan, Batal menghentikan proses.",
-  "publishedAt": "2027-01-01T12:20:30.277Z",
+  "version": "1.0.14",
+  "notes": "Audit menyeluruh: upload terikat proyek 16:9, ganti audio bersih, tempo/nada diperbaiki, tempelan lirik tersimpan, resolusi 9:16 sesuai label, keamanan unduhan alat, preview hemat CPU.",
+  "publishedAt": "2027-01-01T12:35:26.514Z",
   "installer": {
-    "url": "https://github.com/gancellpati-bit/vizlirik/releases/download/v1.0.13/VizLirik-Setup-1.0.13.exe",
-    "sha256": "fec2ee97ccd2fca7d4f95c8726925cbfb18e6712a7ac524bf7a3704bf4c8b857",
-    "size": 109291534
+    "url": "https://github.com/gancellpati-bit/vizlirik/releases/download/v1.0.14/VizLirik-Setup-1.0.14.exe",
+    "sha256": "b76ed63a5ecde9576d8e7a38938afd603548470e1ca597b7e82d57d2ff6cf20a",
+    "size": 109294616
   },
-  "signature": "swDQizmnue18CUB+fea41QYlR56CfOFOcFUWUvWvsrjweWHjzx5ZhUPAwxYMgqMPEiDo8C3ygVZPr7t0py67BA=="
+  "signature": "NL/vvFhtQUxNPRcdHbf3zI7f7ZKnwu0T1euD+3ITdimILDXLBOrydA3dWNBiebGsdb6ejasu0iuEzsf91ytsAw=="
 }
