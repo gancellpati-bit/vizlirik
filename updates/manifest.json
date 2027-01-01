@@ -1,12 +1,12 @@
 {
   "app": "vizlirik",
-  "version": "1.0.12",
-  "notes": "Perbaikan Pisah Vokal di Windows: pengekstrak terbundel, tidak bergantung tar/bzip2 sistem. Pesan error ramah.",
-  "publishedAt": "2027-01-01T11:49:28.297Z",
+  "version": "1.0.13",
+  "notes": "Pengaman beban berat: peringatan RAM kecil sebelum Pisah Vokal/mode Akurat, thread dibatasi, prioritas diturunkan, Batal menghentikan proses.",
+  "publishedAt": "2027-01-01T12:20:30.277Z",
   "installer": {
-    "url": "https://github.com/gancellpati-bit/vizlirik/releases/download/v1.0.12/VizLirik-Setup-1.0.12.exe",
-    "sha256": "23d4f37afe1e0a226b7a4a2a5e69d3372168a82e7f74f281ab89a747232c87be",
-    "size": 109290154
+    "url": "https://github.com/gancellpati-bit/vizlirik/releases/download/v1.0.13/VizLirik-Setup-1.0.13.exe",
+    "sha256": "fec2ee97ccd2fca7d4f95c8726925cbfb18e6712a7ac524bf7a3704bf4c8b857",
+    "size": 109291534
   },
-  "signature": "NRQd+UbT34iFge62tU5gggs9qMAp9tWXes8ngUfFAiVqCO1abb5TGlR5ukwNKfoT8J7482XguKyXb0TCBQQ2CQ=="
+  "signature": "swDQizmnue18CUB+fea41QYlR56CfOFOcFUWUvWvsrjweWHjzx5ZhUPAwxYMgqMPEiDo8C3ygVZPr7t0py67BA=="
 }
