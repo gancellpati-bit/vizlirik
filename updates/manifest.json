@@ -1,12 +1,12 @@
 {
   "app": "vizlirik",
-  "version": "1.0.10",
-  "notes": "Perbaikan tumpukan lirik di 0:00, klik elemen preview membuka pengaturannya, preset lirik umum + per genre dan pustaka genre masa depan, gerakan latar mengikuti musik.",
-  "publishedAt": "2027-01-01T08:29:43.079Z",
+  "version": "1.0.11",
+  "notes": "Kejelasan proses lirik: status menyebut nama proses (Tempel & Sesuaikan / Lirik Otomatis), bar loading menempel di bawah tombol yang bekerja dan tombolnya berdenyut; pola sama untuk Pisah Vokal dan Ekspor.",
+  "publishedAt": "2027-01-01T09:28:23.913Z",
   "installer": {
-    "url": "https://github.com/gancellpati-bit/vizlirik/releases/download/v1.0.10/VizLirik-Setup-1.0.10.exe",
-    "sha256": "9980c25da72fad16ae57ad02f73b2dfdd8b5623d65537b4802d7a8c03c259518",
-    "size": 108874474
+    "url": "https://github.com/gancellpati-bit/vizlirik/releases/download/v1.0.11/VizLirik-Setup-1.0.11.exe",
+    "sha256": "6fddbabed8e2465b06b0cf78b7c5c7a307699af13e4ff85cc521214b602c165b",
+    "size": 108855506
   },
-  "signature": "kU8KROCCKBmegPYGAE0UGBHTAn+uqed9J2lGNixCPnEHCGM8nqpSsh4shie09uJEmTg63wiSTYZbwUAegYWhDg=="
+  "signature": "DNfBPXJHVdVQC4WUwl1BvkX6GqsmzPu+RqiZek5Aawr2rbMTzK9DJNzdAlHOk9GbBA9LoS/FX0KfOwqYx1zYBw=="
 }
