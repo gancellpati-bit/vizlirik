@@ -1,12 +1,12 @@
 {
   "app": "vizlirik",
-  "version": "1.0.4",
-  "notes": "Mode Cepat: seret lagu langsung jadi, template genre R&B/Reggae/Rock sekali klik, antrean banyak lagu, Shorts otomatis cari reff, paket upload thumbnail+judul/deskripsi/hashtag, klik dua kali judul untuk edit, latar logo putih bisa dihilangkan. Plus audit menyeluruh: banyak perbaikan bug dan kinerja untuk RAM 4 GB.",
-  "publishedAt": "2026-12-31T16:46:35.960Z",
+  "version": "1.0.5",
+  "notes": "Baru: tampilan bertema genre, profil channel tanpa batas (R&B/Reggae/Rock), upload langsung ke YouTube, pisah vokal + cover instrumental, tempo & nada, cadangan otomatis, thumbnail A/B, latar siap pakai, intro/outro, suara standar YouTube, putar latar + shortcut keyboard, dan Lihat Hasil Akhir.",
+  "publishedAt": "2027-01-01T05:00:43.797Z",
   "installer": {
-    "url": "https://github.com/gancellpati-bit/vizlirik/releases/download/v1.0.4/VizLirik-Setup-1.0.4.exe",
-    "sha256": "18161ec9e19e17c684ba0e12c38dc97b7199b1a3ca7f753a5d94e492ef1585d6",
-    "size": 108825387
+    "url": "https://github.com/gancellpati-bit/vizlirik/releases/download/v1.0.5/VizLirik-Setup-1.0.5.exe",
+    "sha256": "8a5d21a1ed86c518269ab797c81cc9fa89518459f94049a10d2dce4dce063001",
+    "size": 108839599
   },
-  "signature": "OfqjNo6S73NHfOuBKOJdlAGZhoXHI3Jx3O/gMzqaRP3wlOr+vdgvVWFj8JqgnyU1LCXKs4czlQXqReIKCSI0Cg=="
+  "signature": "8IoSC8HoNLWKgHn1uUgUfAuWlMhn9PRvpvZxoNZ4dVvahDefqEyfJJcGJKY+e/bPwLwSZxNjy2bBCj+2eRucDA=="
 }
