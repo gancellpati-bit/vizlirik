@@ -1,12 +1,12 @@
 {
   "app": "vizlirik",
-  "version": "1.0.5",
-  "notes": "Baru: tampilan bertema genre, profil channel tanpa batas (R&B/Reggae/Rock), upload langsung ke YouTube, pisah vokal + cover instrumental, tempo & nada, cadangan otomatis, thumbnail A/B, latar siap pakai, intro/outro, suara standar YouTube, putar latar + shortcut keyboard, dan Lihat Hasil Akhir.",
-  "publishedAt": "2027-01-01T05:00:43.797Z",
+  "version": "1.0.6",
+  "notes": "Baru: Karaoke Nyaman 2/3 baris dengan perpindahan halus dan aba-aba baris berikutnya, penyelarasan rasa timing antar gaya, Sesuaikan Gaya Lirik (UPPERCASE/lowercase/Title Case, font, efek, warna, jarak, kecepatan) tersimpan sebagai Gaya Saya bernama di profil channel, font/warna/efek judul dan nama artis, kontras otomatis, baris panjang dipotong otomatis, dan reff tampil lebih menonjol.",
+  "publishedAt": "2027-01-01T05:32:00.359Z",
   "installer": {
-    "url": "https://github.com/gancellpati-bit/vizlirik/releases/download/v1.0.5/VizLirik-Setup-1.0.5.exe",
-    "sha256": "8a5d21a1ed86c518269ab797c81cc9fa89518459f94049a10d2dce4dce063001",
-    "size": 108839599
+    "url": "https://github.com/gancellpati-bit/vizlirik/releases/download/v1.0.6/VizLirik-Setup-1.0.6.exe",
+    "sha256": "0f9c4b3ede7ded9ac9e3d9ca3eab45bf6cc345199f64303be3f1afe189ba4e7c",
+    "size": 108847478
   },
-  "signature": "8IoSC8HoNLWKgHn1uUgUfAuWlMhn9PRvpvZxoNZ4dVvahDefqEyfJJcGJKY+e/bPwLwSZxNjy2bBCj+2eRucDA=="
+  "signature": "qKANbXJzz7wDiG2rOCvS6/trNtfEuc0twYk/fxQVnUTLJ4xxJsSJAwCxMrjTAqw2aUZIuQlTh8sAaSiMpRYgDQ=="
 }
