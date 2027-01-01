@@ -1,12 +1,12 @@
 {
   "app": "vizlirik",
-  "version": "1.0.15",
-  "notes": "Semua ide audit: koreksi tempo/fase, ringkasan ekspor, pilih thumbnail A/B, antrean persisten, satu definisi reff, prompt genre lengkap, indikator kelengkapan, kamus hati-hati, cadangan berkala, decode hemat memori, hapus semua lirik.",
-  "publishedAt": "2027-01-01T12:47:42.726Z",
+  "version": "1.0.16",
+  "notes": "Perbaikan penempatan lirik dari uji lagu asli: prompt awal whisper dihapus (meracuni verse lembut), segmen halusinasi intro dibuang, kata pendek hanya pasangan persis.",
+  "publishedAt": "2027-01-01T13:19:01.797Z",
   "installer": {
-    "url": "https://github.com/gancellpati-bit/vizlirik/releases/download/v1.0.15/VizLirik-Setup-1.0.15.exe",
-    "sha256": "ada63155b8d16e48c22441dbe9f529da9edefbebdb03f0a6df10c81254be0e4e",
-    "size": 109302471
+    "url": "https://github.com/gancellpati-bit/vizlirik/releases/download/v1.0.16/VizLirik-Setup-1.0.16.exe",
+    "sha256": "6bdec07fdceae9d00b668a9a2a17ec0bf6017b1a8b70bd61b6d44713a2c8e115",
+    "size": 109302999
   },
-  "signature": "DFWUG1hpQ0vNg746VUSIM+HSgI3rloLMkpuqeXO0qesSY/IKGp3mBtJs1eif5jTKfc/5Tsviw3JlFVCmKmwBBg=="
+  "signature": "Qzn2OPglvtXVF2U8VNw1TUPzz9vFwTDedy9J9l8cUZ7KHwOrHBOGNWfYkCT0SpH5U8uowgPOAuCgNsJ6SU7/BA=="
 }
