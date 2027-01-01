@@ -1,12 +1,12 @@
 {
   "app": "vizlirik",
-  "version": "1.0.6",
-  "notes": "Baru: Karaoke Nyaman 2/3 baris dengan perpindahan halus dan aba-aba baris berikutnya, penyelarasan rasa timing antar gaya, Sesuaikan Gaya Lirik (UPPERCASE/lowercase/Title Case, font, efek, warna, jarak, kecepatan) tersimpan sebagai Gaya Saya bernama di profil channel, font/warna/efek judul dan nama artis, kontras otomatis, baris panjang dipotong otomatis, dan reff tampil lebih menonjol.",
-  "publishedAt": "2027-01-01T05:32:00.359Z",
+  "version": "1.0.7",
+  "notes": "Baru: meja kerja per channel — klik profil channel beralih ke proyek terakhir channel itu atau proyek kosong baru, proyek channel lain tidak tertimpa; tombol Pasang template ke proyek ini untuk perilaku lama; daftar proyek terfilter per channel dengan lencana channel; ingat proyek dan tahap terakhir tiap channel; folder hasil ekspor per channel di Videos/VizLirik/<nama channel>.",
+  "publishedAt": "2027-01-01T06:14:27.434Z",
   "installer": {
-    "url": "https://github.com/gancellpati-bit/vizlirik/releases/download/v1.0.6/VizLirik-Setup-1.0.6.exe",
-    "sha256": "0f9c4b3ede7ded9ac9e3d9ca3eab45bf6cc345199f64303be3f1afe189ba4e7c",
-    "size": 108847478
+    "url": "https://github.com/gancellpati-bit/vizlirik/releases/download/v1.0.7/VizLirik-Setup-1.0.7.exe",
+    "sha256": "70e604c8d85631cc97009d185eaa1b8c7717ca8c3563ac25d11c7c9f7d3cd2fb",
+    "size": 108850001
   },
-  "signature": "qKANbXJzz7wDiG2rOCvS6/trNtfEuc0twYk/fxQVnUTLJ4xxJsSJAwCxMrjTAqw2aUZIuQlTh8sAaSiMpRYgDQ=="
+  "signature": "yfNu8+bsMUt55I3D4IPwbZV4e2PDYXlh5cJj+dUGk3Ct+DepslWkb5SIVT3nXULjWuix6oa+2jQjBvtm0JGnBA=="
 }
